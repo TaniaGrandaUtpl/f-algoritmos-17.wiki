@@ -7,10 +7,12 @@ DIA fue desarrollada como parte del proyecto GNOME. Está concebido de forma mod
 -Incluye varias páginas de impresión.
 -Exportación a muchos formatos de imágenes y diagramas (EPS, SVG, CGM Y PNG)
 -Funciona en Windows, GNU/Linux y Mac OS X.
+**¿Cómo se usa?**
+
 ## **Conclusiones:**
 ## **Recomendaciones:**
 ## **Bibliografía:**
-http://gotspots.eu/blog/diseno-diagramas-herramientas-opensource/
+http://gotspots.eu/blog/diseno-diagramas-herramientas-opensource/                                                                                                   
 http://servicio.uca.es/softwarelibre/programas/dibujo/dia
 https://wwwhatsnew.com/2012/02/02/6-excelentes-alternativas-gratuitas-a-microsoft-visio/
 ## **Anexos:**
