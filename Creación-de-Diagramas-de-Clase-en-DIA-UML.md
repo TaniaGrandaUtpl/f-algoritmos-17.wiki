@@ -2,16 +2,19 @@
 **Tema:** Creación de Diagramas de Clase en DIA UML
 ## **Desarrollo:**
 **DIA** es una aplicación Open Source muy potente que sirve para la creación de diagramas de clases UML, Diagramas de Flujo, Mapas de Red, diagramas Entidad/Relación, cronogramas, diagramas para cibernética, diagramas de circuitos eléctricos, etc. La interfaz y las funciones se basan en Windows Visio. Tiene un diseño muy intuitivo, iconos grandes, inserción de imágenes y cuadrículas guía en le campo de dibujo.
-DIA fue desarrollada como parte del proyecto GNOME. Está concebido de forma modular, con diferentes paquetes de formas para diferentes necesidades. Este software fue pensado como un sustituto de para la aplicación comercial "Visio".
+DIA fue desarrollada como parte del proyecto GNOME. Está concebido de forma modular, con diferentes paquetes de formas para diferentes necesidades. Este software fue pensado como un sustituto de para la aplicación comercial "Visio".Viene con un módulo de Python integrado.
 # **Características:**
 -Incluye varias páginas de impresión.
 -Exportación a muchos formatos de imágenes y diagramas (EPS, SVG, CGM Y PNG)
 -Funciona en Windows, GNU/Linux y Mac OS X.
-**Modo de uso: **
+**Modo de uso:**
 Se selecciona el tipo de diagrama que se desea usar y arrastramos los elementos al area o campo de trabajo.
 Se puede modificar las propiedades de los elementos que se han seleccionado al hacer doble click en el elemento.
 **Creación de Diagramas de Clases con DIA Paso a Paso:**
-1. En la paleta de componente seleccionamos UML, en el desplegable.
+1. En la paleta de componente seleccionamos UML, en el desplegable, y nos aparecerá las herramientas o elementos para crear diagramas de clases.
+2. Para comenzar a crear nuestros diagramas de clase, tenemos que hacer lo que se mencionó anteriormente, pichamos o hacemos click en el elemento que se quiera usar de la paleta y en el campo de trabajo hacemos clic en inmediatamente aparecerá.
+3. Si se desea modificar un elemento, hacemos doble clic sobre ella ya sea una clase o relacion, aparecerá una ventana en donde en cuál por ejemplo si es una clase, introduciremos el nombre, atributos, operaciones, su visibilidad, tipo de dato, entre otras asi mismo en una Relación, se intrudicira si es de 1..*, 1..1, *..* o de *..1, es decir, su multiplicidad, visibilidad, ect.
+
 
 ## **Conclusiones:**
 ## **Recomendaciones:**
