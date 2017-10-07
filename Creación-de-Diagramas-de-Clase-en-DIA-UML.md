@@ -9,7 +9,7 @@ DIA fue desarrollada como parte del proyecto GNOME. Está concebido de forma mod
 -Funciona en Windows, GNU/Linux y Mac OS X.
 ## **Conclusiones:**
 ## **Recomendaciones:**
-## **Bibliografía: **
+## **Bibliografía:**
 http://gotspots.eu/blog/diseno-diagramas-herramientas-opensource/
 http://servicio.uca.es/softwarelibre/programas/dibujo/dia
 https://wwwhatsnew.com/2012/02/02/6-excelentes-alternativas-gratuitas-a-microsoft-visio/
