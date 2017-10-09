@@ -5,11 +5,16 @@
 **DIA** es una aplicación Open Source muy potente que sirve para la creación de diagramas de clases UML, Diagramas de Flujo, Mapas de Red, diagramas Entidad/Relación, cronogramas, diagramas para cibernética, diagramas de circuitos eléctricos, etc. La interfaz y las funciones se basan en Windows Visio. Tiene un diseño muy intuitivo, iconos grandes, inserción de imágenes y cuadrículas guía en le campo de dibujo.
 DIA fue desarrollada como parte del proyecto GNOME. Está concebido de forma modular, con diferentes paquetes de formas para diferentes necesidades. Este software fue pensado como un sustituto de para la aplicación comercial "Visio".Viene con un módulo de Python integrado.
 
-# **Características:**
+**Características:**
+
 -Incluye varias páginas de impresión.
+
 -Exportación a muchos formatos de imágenes y diagramas (EPS, SVG, CGM Y PNG)
+
 -Funciona en Windows, GNU/Linux y Mac OS X.
+
 -Cuenta con una gran variedad de herramientas de dibujo.
+
 -Cuenta con la funcionalidad de agrupar en capas aquellos objetos que estén relacionadas pudiendo tambien mostrar su visibilidad o no.
 
 **Modo de uso:**
@@ -33,11 +38,17 @@ Se puede modificar las propiedades de los elementos que se han seleccionado al h
 DIA es un excelente software para crear diagramas de clases, de facil uso y sin problemas de compatibilad con el SO por lo cuál es muy recomendable sacarle provecho a este software.
 
 ## **Bibliografía:**
+
 http://gotspots.eu/blog/diseno-diagramas-herramientas-opensource/                                                                                                   
+
 http://servicio.uca.es/softwarelibre/programas/dibujo/dia
+
 https://wwwhatsnew.com/2012/02/02/6-excelentes-alternativas-gratuitas-a-microsoft-visio/
+
 https://www.taringa.net/posts/ciencia-educacion/10083069/Dia---creador-de-diagramas.html
+
 https://www.bilib.es/recursos/catalogo-de-aplicaciones/analisis/doc/analisis-de-aplicacion-editor-de-diagramas-dia/docctrl/show/Documento/
+
 Manual Dia by Kevin Breit, Henry House, Judith Samson, Alan Horkan, Thomas Harding, and Mark Dexter
 
 ## **Anexos:**
