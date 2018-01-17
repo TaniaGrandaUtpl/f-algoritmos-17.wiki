@@ -8,10 +8,10 @@ Los métodos recursivos se pueden usar en cualquier situación en la que la solu
 Hay muchos algoritmos que sólo se resuelven con recursividad, o al menos cuya resolución más directa y elegante está basada en realizar funciones recursivas, que se llamen a si mismas para obtener el resultado final. Por ejemplo el recorrido de diversas estructuras de datos, como las de tipo árbol, siempre se acostumbran a realizar de manera recursiva, para poder estar seguros de que pasamos por todas las ramas del árbol.
 
 **En la recursividad consta de 2 partes:**
-- Base:
+- **Base:**
 Es la última instancia que obtiene un método recursivo permitiéndole a este ser infinito. Para que un definición recursiva este completamente identificada es necesario tener un componente base que se calcule sin recursividad.
 
-- Regla recursiva: 
+- **Regla recursiva:** 
 Las estructuras de control que se pueden formar combinando de manera válida la secuenciación iteración condicional y selección también son válidos.
 
 **Tipos:**
