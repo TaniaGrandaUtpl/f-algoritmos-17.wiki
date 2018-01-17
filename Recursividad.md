@@ -15,10 +15,8 @@ Es la última instancia que obtiene un método recursivo permitiéndole a este s
 Fórmula que da la solución del problema en función define de un problema del mismo tipo.
 
 Tipos:
-Podemos distinguir dos tipos de recursividad:
-
-Directa: Cuando un subprograma se llama a si mismo una o mas veces directamente.
-Indirecta: Cuando se definen una serie de subprogramas usándose unos a otros.
+- Directa: Cuando un subprograma se llama a si mismo una o mas veces directamente.
+- Indirecta: Cuando se definen una serie de subprogramas usándose unos a otros.
 
 ## CONCLUSIONES Y RECOMENDACIONES
 Se puede concluir que la recursividad es una técnica muy importante en la resolución de problemas y en la programación.
