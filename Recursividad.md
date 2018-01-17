@@ -1,4 +1,4 @@
-Fecha: 17-01-2018
+**Fecha:** 17-01-2018
 
 ## DESARROLLO:
 La recursividad permite que un bloque de intrucciones se ejecute un cierto número de veces, es decir realiza una llamada a una función de ella misma, evitando de esa manera el uso de bucles y otros iteradores, una solución recursiva es, normalmente, menos eficiente en términos de tiempo de computadora.
@@ -7,18 +7,18 @@ Los métodos recursivos se pueden usar en cualquier situación en la que la solu
 
 Hay muchos algoritmos que sólo se resuelven con recursividad, o al menos cuya resolución más directa y elegante está basada en realizar funciones recursivas, que se llamen a si mismas para obtener el resultado final. Por ejemplo el recorrido de diversas estructuras de datos, como las de tipo árbol, siempre se acostumbran a realizar de manera recursiva, para poder estar seguros de que pasamos por todas las ramas del árbol.
 
-En la recursividad consta de 2 partes:
+**En la recursividad consta de 2 partes:**
 - Base:
 Es la última instancia que obtiene un método recursivo permitiéndole a este ser infinito. Para que un definición recursiva este completamente identificada es necesario tener un componente base que se calcule sin recursividad.
 
 - Regla recursiva: 
 Las estructuras de control que se pueden formar combinando de manera válida la secuenciación iteración condicional y selección también son válidos.
 
-Tipos:
+**Tipos:**
 - Directa: Cuando un subprograma se llama a si mismo una o mas veces directamente.
 - Indirecta: Cuando se definen una serie de subprogramas usándose unos a otros.
 
-Para medir la eficacia de un algoritmo recursivo se tienen en cuenta tres factores:
+**Para medir la eficacia de un algoritmo recursivo se tienen en cuenta tres factores:**
 - Tiempo de ejecución
 - Uso de memoria
 - Legibilidad y facilidad de comprensión
@@ -41,4 +41,4 @@ http://exa.unne.edu.ar/informatica/programacion1/public_html/archivos/recursivid
 
 ## ANEXOS
 ![](http://www.monografias.com/trabajos104/programacion-recursividad/img11.png)
-![](https://www.google.com.ec/search?biw=1366&bih=662&tbm=isch&sa=1&ei=2NdeWuLEJoa3zwKb8YTgBg&q=recursividad+programacion&oq=recursividad+pro&gs_l=psy-ab.3.0.0j0i24k1l9.48.342.0.1950.3.3.0.0.0.0.298.298.2-1.1.0....0...1c.1.64.psy-ab..2.1.298....0.7opNo2x3VDE#imgdii=cDdQDdvkhhp8xM:&imgrc=847W1xWQ24rqQM:)
+![](http://www.monografias.com/trabajos104/programacion-recursividad/img10.png)
