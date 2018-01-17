@@ -15,8 +15,8 @@ Es la última instancia que obtiene un método recursivo permitiéndole a este s
 Las estructuras de control que se pueden formar combinando de manera válida la secuenciación iteración condicional y selección también son válidos.
 
 **Tipos:**
-- Directa: Cuando un subprograma se llama a si mismo una o mas veces directamente.
-- Indirecta: Cuando se definen una serie de subprogramas usándose unos a otros.
+- **Directa:** Cuando un subprograma se llama a si mismo una o mas veces directamente.
+- **Indirecta:** Cuando se definen una serie de subprogramas usándose unos a otros.
 
 **Para medir la eficacia de un algoritmo recursivo se tienen en cuenta tres factores:**
 - Tiempo de ejecución
